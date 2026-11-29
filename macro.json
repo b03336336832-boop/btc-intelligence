@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T22:00:40.788473+00:00",
+  "updated": "2026-11-29T01:32:41.050500+00:00",
   "rates": [],
   "news": [
     {
@@ -61,6 +61,66 @@
       "title": "ECB:  Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
       "date": "Wed, 18 Nov 2026 10:00:00 +0100"
+    },
+    {
+      "title": "Fed: Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
+    },
+    {
+      "title": "Fed: Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
+    },
+    {
+      "title": "Fed: Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "date": "Tue, 24 Nov 2026 19:00:00 GMT"
+    },
+    {
+      "title": "Fed: Federal Reserve announces College Fed Challenge winners",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+      "date": "Fri, 20 Nov 2026 21:15:00 GMT"
+    },
+    {
+      "title": "Fed: Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+      "date": "Fri, 20 Nov 2026 15:00:00 GMT"
+    },
+    {
+      "title": "Fed: Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+      "date": "Thu, 19 Nov 2026 16:00:00 GMT"
+    },
+    {
+      "title": "Fed: Minutes of the Federal Open Market Committee, October 27-28, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+      "date": "Wed, 18 Nov 2026 19:00:00 GMT"
+    },
+    {
+      "title": "Fed: Agencies extend comment period for proposed third-party risk management guidance ",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+      "date": "Fri, 13 Nov 2026 21:15:00 GMT"
+    },
+    {
+      "title": "Fed: Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+      "date": "Thu, 12 Nov 2026 18:30:00 GMT"
+    },
+    {
+      "title": "Fed: Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+      "date": "Thu, 12 Nov 2026 17:45:00 GMT"
+    },
+    {
+      "title": "Fed: Federal Reserve Board issues enforcement action with former employee of United Community Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+      "date": "Thu, 12 Nov 2026 16:00:00 GMT"
+    },
+    {
+      "title": "Fed: Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
+      "date": "Mon, 9 Nov 2026 21:00:00 GMT"
     }
   ],
   "errors": {
@@ -72,7 +132,6 @@
     "Nasdaq": "The read operation timed out",
     "EURUSD daily reference": "The read operation timed out",
     "2Y spread": "'US 2Y'",
-    "10Y spread": "'US 10Y'",
-    "Fed": "HTTP Error 404: Not Found"
+    "10Y spread": "'US 10Y'"
   }
 }
