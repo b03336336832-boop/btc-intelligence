@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-01T05:21:58.241033+00:00",
+  "updated": "2026-12-01T08:47:30.583112+00:00",
   "rates": [],
   "news": [
+    {
+      "title": "ECB:  Piero Cipollone: Interview with The Banker",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "date": "Tue, 01 Dec 2026 09:00:00 +0100"
+    },
     {
       "title": "ECB:  Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
@@ -56,11 +61,6 @@
       "title": "ECB:  ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
       "date": "Mon, 23 Nov 2026 11:00:00 +0100"
-    },
-    {
-      "title": "ECB:  Christine Lagarde: Acting in time",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261120~e52bcc4db2.en.html",
-      "date": "Fri, 20 Nov 2026 09:30:00 +0100"
     },
     {
       "title": "Fed: Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
