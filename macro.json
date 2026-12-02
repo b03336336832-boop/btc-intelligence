@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-02T05:27:14.107423+00:00",
+  "updated": "2026-12-02T08:48:57.456891+00:00",
   "rates": [],
   "news": [
+    {
+      "title": "ECB:  Christine Lagarde: Why financial literacy matters for Europe\u2019s future",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+      "date": "Wed, 02 Dec 2026 09:40:00 +0100"
+    },
     {
       "title": "ECB:  Piero Cipollone: Interview with The Banker",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
@@ -56,11 +61,6 @@
       "title": "ECB:  Philip R. Lane: Climate change and monetary policy",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
       "date": "Mon, 23 Nov 2026 15:30:00 +0100"
-    },
-    {
-      "title": "ECB:  ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
-      "date": "Mon, 23 Nov 2026 11:00:00 +0100"
     },
     {
       "title": "Fed: Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
