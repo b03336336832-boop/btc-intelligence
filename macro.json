@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-04T07:44:53.085683+00:00",
+  "updated": "2026-12-04T10:24:44.609389+00:00",
   "rates": [],
   "news": [
+    {
+      "title": "ECB:  Boris Vuj\u010di\u0107: The AI opportunity for the euro area and the ECB ",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "date": "Fri, 04 Dec 2026 09:15:00 +0100"
+    },
     {
       "title": "ECB:  Boris Vuj\u010di\u0107: Effective macroprudential policy in an uncertain world",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
@@ -56,11 +61,6 @@
       "title": "ECB:  ECB Consumer Expectations Survey results \u2013 October 2026",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
       "date": "Fri, 27 Nov 2026 10:00:00 +0100"
-    },
-    {
-      "title": "ECB:  Meeting of 28-29 October 2026",
-      "url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-      "date": "Thu, 26 Nov 2026 13:30:00 +0100"
     },
     {
       "title": "Fed: Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
