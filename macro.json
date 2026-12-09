@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-09T16:57:58.819288+00:00",
+  "updated": "2026-12-09T19:26:42.817937+00:00",
   "rates": [],
   "news": [
+    {
+      "title": "ECB:  Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "date": "Wed, 09 Dec 2026 18:30:00 +0100"
+    },
     {
       "title": "ECB:  Philip R. Lane: Interview with Le Monde",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
@@ -58,9 +63,14 @@
       "date": "Mon, 30 Nov 2026 11:00:00 +0100"
     },
     {
-      "title": "ECB:  Boris Vuj\u010di\u0107: Interview with Kurier",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-      "date": "Sat, 28 Nov 2026 09:00:00 +0100"
+      "title": "Fed: Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "date": "Wed, 9 Dec 2026 19:00:00 GMT"
+    },
+    {
+      "title": "Fed: Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting ",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "date": "Wed, 9 Dec 2026 19:00:00 GMT"
     },
     {
       "title": "Fed: Federal Reserve Board announces approval of application by First Bancorp",
@@ -73,13 +83,13 @@
       "date": "Tue, 1 Dec 2026 21:00:00 GMT"
     },
     {
-      "title": "Fed: Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "title": "Fed: Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "date": "Wed, 25 Nov 2026 20:00:00 GMT"
     },
     {
-      "title": "Fed: Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "title": "Fed: Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "date": "Wed, 25 Nov 2026 20:00:00 GMT"
     },
     {
@@ -111,16 +121,6 @@
       "title": "Fed: Agencies extend comment period for proposed third-party risk management guidance ",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
       "date": "Fri, 13 Nov 2026 21:15:00 GMT"
-    },
-    {
-      "title": "Fed: Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
-      "date": "Thu, 12 Nov 2026 18:30:00 GMT"
-    },
-    {
-      "title": "Fed: Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-      "date": "Thu, 12 Nov 2026 17:45:00 GMT"
     }
   ],
   "errors": {
