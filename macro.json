@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-10T05:03:26.952236+00:00",
+  "updated": "2026-12-10T08:24:05.107276+00:00",
   "rates": [],
   "news": [
+    {
+      "title": "ECB:  Frank Elderson: Interview with Milano Finanza",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+      "date": "Thu, 10 Dec 2026 08:00:00 +0100"
+    },
     {
       "title": "ECB:  Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
@@ -56,11 +61,6 @@
       "title": "ECB:  Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
       "date": "Mon, 30 Nov 2026 15:30:00 +0100"
-    },
-    {
-      "title": "ECB:  Piero Cipollone: Interview with The Asian Banker",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-      "date": "Mon, 30 Nov 2026 11:00:00 +0100"
     },
     {
       "title": "Fed: Federal Reserve issues FOMC statement",
