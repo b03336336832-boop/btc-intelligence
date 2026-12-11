@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T13:59:04.664558+00:00",
+  "updated": "2026-12-11T16:50:12.798288+00:00",
   "rates": [],
   "news": [
     {
@@ -63,6 +63,11 @@
       "date": "Mon, 30 Nov 2026 15:30:00 +0100"
     },
     {
+      "title": "Fed: Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "date": "Fri, 11 Dec 2026 16:00:00 GMT"
+    },
+    {
       "title": "Fed: Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
       "date": "Thu, 10 Dec 2026 16:45:00 GMT"
@@ -88,13 +93,13 @@
       "date": "Tue, 1 Dec 2026 21:00:00 GMT"
     },
     {
-      "title": "Fed: Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "title": "Fed: Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "date": "Wed, 25 Nov 2026 20:00:00 GMT"
     },
     {
-      "title": "Fed: Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "title": "Fed: Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "date": "Wed, 25 Nov 2026 20:00:00 GMT"
     },
     {
@@ -116,11 +121,6 @@
       "title": "Fed: Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
       "date": "Thu, 19 Nov 2026 16:00:00 GMT"
-    },
-    {
-      "title": "Fed: Minutes of the Federal Open Market Committee, October 27-28, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-      "date": "Wed, 18 Nov 2026 19:00:00 GMT"
     }
   ],
   "errors": {
