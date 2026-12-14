@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-14T14:12:46.906678+00:00",
+  "updated": "2026-12-14T16:55:20.338164+00:00",
   "rates": [],
   "news": [
+    {
+      "title": "ECB:  ECB selects design for new euro banknotes",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+      "date": "Mon, 14 Dec 2026 17:40:00 +0100"
+    },
+    {
+      "title": "ECB:  ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+      "date": "Mon, 14 Dec 2026 16:00:00 +0100"
+    },
     {
       "title": "ECB:  Frank Elderson: Interview with Milano Finanza",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
@@ -51,16 +61,6 @@
       "title": "ECB:  Christine Lagarde: Why financial literacy matters for Europe\u2019s future",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
       "date": "Wed, 02 Dec 2026 09:40:00 +0100"
-    },
-    {
-      "title": "ECB:  Piero Cipollone: Interview with The Banker",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-      "date": "Tue, 01 Dec 2026 09:00:00 +0100"
-    },
-    {
-      "title": "ECB:  Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-      "date": "Mon, 30 Nov 2026 15:30:00 +0100"
     },
     {
       "title": "Fed: Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
