@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-17T10:01:14.436405+00:00",
+  "updated": "2026-12-17T13:17:19.450307+00:00",
   "rates": [],
   "news": [
+    {
+      "title": "ECB:  Monetary policy decisions",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "date": "Thu, 17 Dec 2026 14:15:00 +0100"
+    },
     {
       "title": "ECB:  ECB selects design for new euro banknotes",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
@@ -56,11 +61,6 @@
       "title": "ECB:  ECB publishes new digital euro progress report ",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
       "date": "Wed, 02 Dec 2026 10:00:00 +0100"
-    },
-    {
-      "title": "ECB:  Christine Lagarde: Why financial literacy matters for Europe\u2019s future",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-      "date": "Wed, 02 Dec 2026 09:40:00 +0100"
     },
     {
       "title": "Fed: Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
