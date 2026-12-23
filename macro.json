@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:10:26.604870+00:00",
+  "updated": "2026-12-23T21:53:44.427922+00:00",
   "rates": [],
   "news": [
     {
@@ -127,7 +127,7 @@
     "US 2Y": "The read operation timed out",
     "US 10Y": "The read operation timed out",
     "Germany 2Y": "max() iterable argument is empty",
-    "Germany 10Y": "HTTP Error 503: Backend fetch failed",
+    "Germany 10Y": "max() iterable argument is empty",
     "Broad dollar index": "The read operation timed out",
     "Nasdaq": "The read operation timed out",
     "EURUSD daily reference": "The read operation timed out",
