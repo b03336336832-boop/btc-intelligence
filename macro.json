@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-24T04:07:09.328640+00:00",
+  "updated": "2026-12-24T07:28:08.085083+00:00",
   "rates": [],
   "news": [
+    {
+      "title": "ECB:  Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+      "date": "Thu, 24 Dec 2026 08:00:00 +0100"
+    },
     {
       "title": "ECB:  ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
@@ -56,11 +61,6 @@
       "title": "ECB:  Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
       "date": "Wed, 09 Dec 2026 18:30:00 +0100"
-    },
-    {
-      "title": "ECB:  Philip R. Lane: Interview with Le Monde",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-      "date": "Tue, 08 Dec 2026 08:30:00 +0100"
     },
     {
       "title": "Fed: Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
