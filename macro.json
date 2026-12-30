@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T17:05:04.570315+00:00",
+  "updated": "2026-12-30T23:42:05.815966+00:00",
   "rates": [],
   "news": [
     {
@@ -63,6 +63,11 @@
       "date": "Wed, 09 Dec 2026 18:30:00 +0100"
     },
     {
+      "title": "Fed: Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "date": "Wed, 30 Dec 2026 19:00:00 GMT"
+    },
+    {
       "title": "Fed: Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
       "date": "Tue, 29 Dec 2026 19:00:00 GMT"
@@ -116,11 +121,6 @@
       "title": "Fed: Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
       "date": "Tue, 1 Dec 2026 21:00:00 GMT"
-    },
-    {
-      "title": "Fed: Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
     }
   ],
   "errors": {
